@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antique Leather Journal - ÉCLAT</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Cinzel', serif;
+      background: #f5e8d3 url('https://source.unsplash.com/random/1920x1080/?old-paper-coffee-stain') center/cover;
+      color: #3c2f2f;
+    }
+    .heading-font { font-family: 'Playfair Display', serif; }
+    .gold { color: #b38b4d; }
+  </style>
+</head>
+<body>
+
+  <nav class="bg-[#f5e8d3]/95 backdrop-blur-md border-b border-[#b38b4d]/30 fixed w-full z-50">
+    <div class="max-w-6xl mx-auto px-8 py-6 flex justify-between items-center">
+      <a href="index.html" class="heading-font text-4xl tracking-wider gold">ÉCLAT</a>
+      <div class="space-x-8 text-lg">
+        <a href="collections.html" class="hover:gold transition">Collections</a>
+        <a href="about.html" class="hover:gold transition">Our Story</a>
+        <a href="journal.html" class="hover:gold transition">Journal</a>
+        <a href="contact.html" class="hover:gold transition">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="pt-28 pb-20 max-w-6xl mx-auto px-8">
+    <div class="grid md:grid-cols-2 gap-16">
+      <img src="https://source.unsplash.com/random/800x1000/?leather-journal" class="rounded-3xl shadow-2xl" alt="Product">
+      
+      <div>
+        <h1 class="heading-font text-5xl">Antique Leather Journal</h1>
+        <p class="text-3xl gold mt-4">$148</p>
+        
+        <p class="mt-8 text-lg leading-relaxed">Hand-bound full-grain leather journal with 240 pages of premium cream paper. Designed to age beautifully with time and use.</p>
+        
+        <button onclick="alert('Added to cart! (Demo)')" 
+                class="mt-10 w-full py-6 bg-[#b38b4d] text-white text-lg tracking-widest hover:bg-[#9c7440]">
+          ADD TO CART
+        </button>
+        
+        <a href="https://yourstore.myshopify.com" target="_blank" class="block text-center mt-6 text-[#b38b4d] hover:underline">
+          Buy on Shopify Store →
+        </a>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

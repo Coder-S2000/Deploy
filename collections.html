@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collections - ÉCLAT</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Cinzel', serif;
+      background: #f5e8d3 url('https://source.unsplash.com/random/1920x1080/?old-paper-coffee-stain') center/cover;
+      color: #3c2f2f;
+    }
+    .heading-font { font-family: 'Playfair Display', serif; }
+    .gold { color: #b38b4d; }
+    .content-bg { background: rgba(255, 248, 240, 0.92); }
+  </style>
+</head>
+<body>
+
+  <nav class="bg-[#f5e8d3]/95 backdrop-blur-md border-b border-[#b38b4d]/30 fixed w-full z-50">
+    <div class="max-w-6xl mx-auto px-8 py-6 flex justify-between items-center">
+      <a href="index.html" class="heading-font text-4xl tracking-wider gold">ÉCLAT</a>
+      <div class="space-x-8 text-lg">
+        <a href="collections.html" class="hover:gold transition">Collections</a>
+        <a href="about.html" class="hover:gold transition">Our Story</a>
+        <a href="journal.html" class="hover:gold transition">Journal</a>
+        <a href="contact.html" class="hover:gold transition">Contact</a>
+      </div>
+      <a href="collections.html" class="flex items-center gap-2 hover:gold transition">
+        <i class="fa-solid fa-bag-shopping"></i> Shop
+      </a>
+    </div>
+  </nav>
+
+  <section class="pt-28 pb-20">
+    <div class="max-w-6xl mx-auto px-8">
+      <h1 class="heading-font text-6xl text-center mb-16 gold">Our Collections</h1>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+        <div class="group cursor-pointer">
+          <img src="https://i5.walmartimages.com/seo/Number-one-Vintage-Leather-Journal-Antique-Handmade-Leather-Bound-Journal-400-Pages-Travel-Journal-Notebook_7267ad7f-ddd3-4f03-96a4-86851a8ee205.671bd3901f4652c0c6aa943696eec012.jpeg" class="w-full h-96 object-cover rounded-3xl shadow-xl transition group-hover:scale-105">
+          <h3 class="text-2xl mt-6 text-center">Leather Journals</h3>
+          <p class="text-center gold mt-2">$128 – $248</p>
+        </div>
+        <div class="group cursor-pointer">
+          <img src="https://source.unsplash.com/random/600x800/?fountain-pen" class="w-full h-96 object-cover rounded-3xl shadow-xl transition group-hover:scale-105">
+          <h3 class="text-2xl mt-6 text-center">Writing Instruments</h3>
+          <p class="text-center gold mt-2">$95 – $450</p>
+        </div>
+        <div class="group cursor-pointer">
+          <img src="https://source.unsplash.com/random/600x800/?coffee-set" class="w-full h-96 object-cover rounded-3xl shadow-xl transition group-hover:scale-105">
+          <h3 class="text-2xl mt-6 text-center">Coffee & Tableware</h3>
+          <p class="text-center gold mt-2">$65 – $320</p>
+        </div>
+      </div>
+
+      <div class="text-center mt-16">
+        <a href="https://yourstore.myshopify.com" target="_blank" 
+           class="inline-block border-2 border-[#b38b4d] px-12 py-6 text-lg tracking-widest hover:bg-[#b38b4d] hover:text-white transition">
+          SHOP ALL ON SHOPIFY →
+        </a>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

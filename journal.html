@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journal - ÉCLAT</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Cinzel', serif;
+      background: #f5e8d3 url('https://source.unsplash.com/random/1920x1080/?old-paper-coffee-stain') center/cover;
+      color: #3c2f2f;
+    }
+    .heading-font { font-family: 'Playfair Display', serif; }
+    .gold { color: #b38b4d; }
+    .content-bg { background: rgba(255, 248, 240, 0.92); }
+  </style>
+</head>
+<body>
+
+  <nav class="bg-[#f5e8d3]/95 backdrop-blur-md border-b border-[#b38b4d]/30 fixed w-full z-50">
+    <div class="max-w-6xl mx-auto px-8 py-6 flex justify-between items-center">
+      <a href="index.html" class="heading-font text-4xl tracking-wider gold">ÉCLAT</a>
+      <div class="space-x-8 text-lg">
+        <a href="collections.html" class="hover:gold transition">Collections</a>
+        <a href="about.html" class="hover:gold transition">Our Story</a>
+        <a href="journal.html" class="hover:gold transition">Journal</a>
+        <a href="contact.html" class="hover:gold transition">Contact</a>
+      </div>
+      <a href="collections.html" class="flex items-center gap-2 hover:gold transition">
+        <i class="fa-solid fa-bag-shopping"></i> Shop
+      </a>
+    </div>
+  </nav>
+
+  <section class="pt-28 pb-20 max-w-5xl mx-auto px-8">
+    <h1 class="heading-font text-6xl text-center mb-16 gold">The Journal</h1>
+    
+    <div class="grid md:grid-cols-2 gap-12">
+      <div class="content-bg p-10 rounded-3xl">
+        <h3 class="text-2xl mb-4">The Art of Slow Living</h3>
+        <p class="text-[#5c4033]">In a world that moves too fast, we find beauty in the ritual of writing with a fountain pen while sipping coffee...</p>
+        <p class="text-sm mt-6 text-[#8b4513]">March 12, 2026</p>
+      </div>
+      
+      <div class="content-bg p-10 rounded-3xl">
+        <h3 class="text-2xl mb-4">Why Leather Ages Beautifully</h3>
+        <p class="text-[#5c4033]">Just like a good coffee stain on paper, fine leather tells a story with every mark and patina...</p>
+        <p class="text-sm mt-6 text-[#8b4513]">February 28, 2026</p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
